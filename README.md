@@ -77,7 +77,7 @@ Features in `cnf.exe`, including ports from **Darner** (`GPL-3.0-or-later`) and 
 - **Phone Call & Voice Audio Fix (`xapu.dll` + `acphal.dll` + XMA2)** — full `DECODE_CONVERT_OPUS` and `CONVERT_PCM` sample-rate/pitch conversion, unaligned output safety, `ApuHeapGetState`, and XMA2 overlap-buffer carry/resume so in-game phone calls play cleanly.
 - **Custom Output Resolution Fix (`1440p` / `1080p` / `936p` / `720p`)** — prevents the `System Init` Frame 0 (`+0x247AF2D`) assert when setting custom output resolutions in `settings.ini` or `F10`.
 
-- **7-Language UI Localisation (`--lang` / `CNF_LANGUAGE` / `F10` Language Menu)** — English, Deutsch, Français, Polski, Türkçe, 简体中文, and 繁體中文 with automatic OS language detection and Unicode/CJK overlay rendering.
+- **9-Language UI Localisation (`--lang` / `CNF_LANGUAGE` / `F10` Language Menu)** — English, Deutsch, Français, Español, Polski, Português (Brasil), Türkçe, 简体中文, and 繁體中文 with automatic OS language detection and Unicode/CJK overlay rendering.
 - **Standalone CPU DSP Reverb (`chad.dll`)** — real partitioned frequency-domain FFT convolution for room/tunnel/environment acoustic reverb instead of dry silence.
 - **Opt-in Stutter-Free Pipeline Wait Budget (`CNF_PIPELINE_WAIT_MS=8`)** — caps per-frame graphics pipeline compilation wait so new shaders while driving don't hitch the render thread.
 - **Full Mouse & Keyboard Support (`CNF_CONTROLS=auto|mnk|pad`)** — Raw Input (`WM_INPUT`) mouse look, LMB/RMB triggers, MMB/XButton1/XButton2, scroll-wheel cycling, sensitivity/invert options, and custom `controls.ini`.
@@ -111,7 +111,7 @@ cargo build --release -p cnf
 - **[VIctory](https://github.com/Marvisak/VIctory)** by Marvisak and contributors (`GPL-3.0-or-later`).
 - **[Darner](https://github.com/tyr0nsur/Darner)** and contributors (`GPL-3.0-or-later`) for DualSense HID, button prompts, `nv-profile`, HDR10, exposure, AMD `amdxc64` fixes, and Z-ROX controller hold.
 - **[XCL](https://github.com/ivall/xcl)** by ivall and contributors (`GPL-2.0-only`) as behavioral reference.
-- Community patches by **Logard0** (CPU DSP reverb, pipeline wait budget), **H-Bole** (localisation), **yyc160** (streaming and render-path performance) and **Sans0001010** (shader cache line endings).
+- Community patches by **Logard0** (CPU DSP reverb, pipeline wait budget), **H-Bole** (localisation), **yyc160** (streaming and render-path performance), **Sans0001010** (shader cache), **Kassadd** (Spanish), **PrincessStellar** (Brazilian Portuguese), **IndianStalker** (mouse camera, map mouse), **Yve** (MVFG frame generation), **SophieTheDoe** (frame-generation HUD exclusion), **Christopher Helmbold** (first-person toggle), **feng** (NVAPI CPU-visible VRAM), **gunvalk** (D3D12 buffer-copy sync), **Molier** (view-finish hang fix), **compl3xity1337** (menu layout on non-16:9 screens), **Ssionn** (key-cap prompts) and **ABDULKADİR ATEŞ** (mod host name).
 
 Licensed under **GPL-3.0-or-later**. See [LICENSE](LICENSE).
 
