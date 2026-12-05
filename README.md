@@ -28,9 +28,9 @@ developer or publisher.
 
 ## 5-Step Quick Start
 
-> **Important:** Do **not** run `cnf.exe` in an empty folder! You need the full CNF runtime folder (`configure.cmd`, `series-s.cmd`, `series-x.cmd`, `bin\dlss\`, `bin\fsr\`, `bin\shader-replace\`), then replace **`CNF\bin\cnf.exe`** with the binary from [**Releases**](https://github.com/Oryx89/cnf/releases/latest).
+> **Important:** Do **not** run `cnf.exe` in an empty folder! You need an existing runtime folder (`configure.cmd`, `series-s.cmd`, `series-x.cmd`, `options.ini`, `bin\dlss\`, `bin\fsr\`, `bin\shader-replace\`). Download **`cnf-windows.zip`** from [**Releases**](https://github.com/Oryx89/cnf/releases/latest): it holds `bin\cnf.exe` and the CNF launcher `bin\launch.ps1`.
 
-1. **Extract base CNF package** and replace `CNF\bin\cnf.exe` with the latest `cnf.exe`.
+1. **Extract `cnf-windows.zip` into your runtime folder** and choose **Replace** for `bin\launch.ps1`. Your saves in `data\` are kept; the first launch rebuilds the shader cache.
 2. **Run `configure.cmd`** and select your unpacked game folder (containing `game_scarlett_master.exe` and `.rpf` files).
 3. **NVIDIA GPUs — Set Shader Heap once** (open **Windows PowerShell as Administrator** and paste one line):
    ```powershell
