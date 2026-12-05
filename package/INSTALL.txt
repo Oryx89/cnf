@@ -1,0 +1,15 @@
+CNF - INSTALL
+
+1. Open your existing runtime folder: the one with series-s.cmd, series-x.cmd,
+   configure.cmd, options.ini and the bin\ folder (bin\dlss, bin\fsr,
+   bin\shader-replace).
+2. Extract this ZIP into that folder and choose "Replace" for bin\launch.ps1.
+   This adds bin\cnf.exe and updates the launcher to use it.
+3. Run configure.cmd once if you have not already (pick the folder with
+   game_scarlett_master.exe).
+4. Start the game with series-s.cmd (8-12 GB VRAM) or series-x.cmd (16 GB+).
+
+The first launch rebuilds the shader cache, so the first load is slow.
+Your saves in data\ are kept.
+
+Community: https://fluxer.gg/MuJHg9H3
