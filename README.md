@@ -9,6 +9,8 @@ copy of the game. It is not affiliated with or endorsed by the game's
 developer or publisher.
 
 > **Community Server (Fluxer):** Join **[https://fluxer.gg/MuJHg9H3](https://fluxer.gg/MuJHg9H3)** for release announcements, testing, troubleshooting and updates.
+>
+> **GTA VI Port Tracker:** Use **[https://buildwatch.online/](https://buildwatch.online/)** to track the latest GTA VI port progress.
 
 ---
 
