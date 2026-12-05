@@ -114,3 +114,5 @@ cargo build --release -p cnf
 - Community patches by **Logard0** (CPU DSP reverb, pipeline wait budget), **H-Bole** (localisation), **yyc160** (streaming and render-path performance) and **Sans0001010** (shader cache line endings).
 
 Licensed under **GPL-3.0-or-later**. See [LICENSE](LICENSE).
+
+**All credit for CNF goes to CNF.**
